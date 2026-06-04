@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Siwel Bryle – Professional Video Editor, VFX Artist & Social Media Growth Specialist from Burundi. Helping creators and brands grow through cinematic visuals and data-driven strategies." />
+  <meta name="keywords" content="video editor, VFX artist, social media growth, YouTube growth, TikTok, content creator, Burundi, Siwel Bryle" />
+  <meta property="og:title" content="Siwel Bryle | Video Editor & VFX Artist" />
+  <meta property="og:description" content="Professional Video Editor, VFX Artist & Social Media Growth Specialist" />
+  <meta property="og:type" content="website" />
+  <title>Siwel Bryle | Video Editor • VFX Artist • Growth Expert</title>
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+<!-- ══════════════ LOADER ══════════════ -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">SB</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <p style="color:var(--text-muted);font-size:.8rem;margin-top:1rem;letter-spacing:2px;">LOADING…</p>
+  </div>
+</div>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<nav class="navbar-custom">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between w-100">
+
+      <a href="#hero" class="navbar-brand-custom">Siwel<span style="color:var(--secondary)">.</span></a>
+
+      <!-- Desktop links -->
+      <div class="d-none d-lg-flex align-items-center gap-1">
+        <a href="#hero"        class="nav-link-custom active">Home</a>
+        <a href="#about"       class="nav-link-custom">About</a>
+        <a href="#skills"      class="nav-link-custom">Skills</a>
+        <a href="#services"    class="nav-link-custom">Services</a>
+        <a href="#portfolio"   class="nav-link-custom">Portfolio</a>
+        <a href="#testimonials"class="nav-link-custom">Reviews</a>
+        <a href="#contact"     class="nav-link-custom">Contact</a>
+      </div>
+
+      <div class="d-flex align-items-center gap-3">
+        <button id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+          <i class="bi bi-sun-fill" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="btn-primary-custom d-none d-md-inline-flex" style="padding:10px 22px;font-size:.85rem;">
+          <i class="bi bi-envelope-fill"></i> Hire Me
+        </a>
+        <!-- Mobile toggler -->
+        <button class="d-lg-none" id="mobileMenuBtn"
+                style="background:var(--glass-bg);border:1px solid var(--glass-border);color:var(--text);width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;"
+                data-bs-toggle="collapse" data-bs-target="#mobileMenu">
+          <i class="bi bi-list fs-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="collapse d-lg-none" id="mobileMenu">
+      <div style="background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:var(--radius);padding:1rem;margin-top:1rem;backdrop-filter:blur(16px);">
+        <a href="#hero"         class="nav-link-custom d-block mb-1">Home</a>
+        <a href="#about"        class="nav-link-custom d-block mb-1">About</a>
+        <a href="#skills"       class="nav-link-custom d-block mb-1">Skills</a>
+        <a href="#services"     class="nav-link-custom d-block mb-1">Services</a>
+        <a href="#portfolio"    class="nav-link-custom d-block mb-1">Portfolio</a>
+        <a href="#testimonials" class="nav-link-custom d-block mb-1">Reviews</a>
+        <a href="#contact"      class="nav-link-custom d-block">Contact</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section id="hero" class="hero-section">
+  <canvas id="particles-canvas"></canvas>
+  <div class="hero-bg-gradient"></div>
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Text -->
+      <div class="col-lg-6 hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Available for new projects
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm<br>
+          <span class="text-gradient">Siwel Bryle</span>
+        </h1>
+        <p class="hero-subtitle">
+          <span id="typedText"></span><span style="color:var(--primary);animation:blink 0.8s infinite;">|</span>
+        </p>
+        <p class="hero-desc">
+          Helping creators and brands grow through professional video editing,
+          visual effects, and powerful social media strategies.
+        </p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn-primary-custom">
+            <i class="bi bi-play-circle-fill"></i> View My Work
+          </a>
+          <a href="#contact" class="btn-outline-custom">
+            <i class="bi bi-envelope"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-social">
+          <a href="https://youtube.com" target="_blank" rel="noopener" title="YouTube">
+            <i class="bi bi-youtube"></i>
+          </a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener" title="TikTok">
+            <i class="bi bi-tiktok"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" title="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="https://wa.me/1234567890" target="_blank" rel="noopener" title="WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+          <a href="mailto:siwelbryle@gmail.com" title="Email">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="col-lg-6 hero-content">
+        <div class="hero-image-wrapper">
+          <!-- Floating badges -->
+          <div class="floating-badge badge-1">
+            <span class="badge-icon">🎬</span>
+            <div><div style="font-size:.7rem;color:var(--text-muted);">Projects Done</div><div>200+</div></div>
+          </div>
+          <div class="floating-badge badge-2">
+            <span class="badge-icon">📈</span>
+            <div><div style="font-size:.7rem;color:var(--text-muted);">Channels Grown</div><div>50+</div></div>
+          </div>
+          <div class="floating-badge badge-3">
+            <span class="badge-icon">✨</span>
+            <div><div style="font-size:.7rem;color:var(--text-muted);">VFX Projects</div><div>80+</div></div>
+          </div>
+          <div class="floating-badge badge-4">
+            <span class="badge-icon">⭐</span>
+            <div><div style="font-size:.7rem;color:var(--text-muted);">Client Rating</div><div>5.0/5</div></div>
+          </div>
+
+          <div class="hero-image-ring">
+            <div class="hero-image-inner">
+              <!-- Replace src with actual profile photo -->
+              <div class="hero-image-placeholder" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:8rem;">
+                🎨
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section id="about" class="about-section section-padding">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Image -->
+      <div class="col-lg-5 reveal-left">
+        <div class="about-image-container">
+          <div class="about-img-placeholder" style="display:flex;align-items:center;justify-content:center;height:500px;background:var(--accent);border-radius:24px;">
+            <span style="font-size:8rem;opacity:.3;">👤</span>
+          </div>
+          <div class="about-glow"></div>
+          <!-- Stats overlay -->
+          <div style="position:absolute;bottom:20px;left:20px;right:20px;background:var(--glass-bg);backdrop-filter:blur(16px);border:1px solid var(--glass-border);border-radius:14px;padding:16px;display:flex;justify-content:space-around;text-align:center;">
+            <div><div style="font-size:1.4rem;font-weight:800;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">5+</div><div style="font-size:.75rem;color:var(--text-muted);">Years Experience</div></div>
+            <div style="width:1px;background:var(--glass-border);"></div>
+            <div><div style="font-size:1.4rem;font-weight:800;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">200+</div><div style="font-size:.75rem;color:var(--text-muted);">Projects</div></div>
+            <div style="width:1px;background:var(--glass-border);"></div>
+            <div><div style="font-size:1.4rem;font-weight:800;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">50+</div><div style="font-size:.75rem;color:var(--text-muted);">Happy Clients</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="col-lg-7 reveal-right">
+        <p style="color:var(--primary);font-weight:600;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:.5rem;">About Me</p>
+        <h2 class="section-title mb-3">The Story Behind<br><span class="text-gradient">The Creator</span></h2>
+        <div class="divider" style="margin:0 0 1.5rem;"></div>
+
+        <p style="color:var(--text-muted);line-height:1.9;margin-bottom:1.2rem;">
+          Born on <strong style="color:var(--text);">September 21, 2006</strong>, in Burundi, I am the firstborn child in my family —
+          a role that shaped me into a driven, responsible, and deeply motivated individual.
+          Creativity has always been my language, and video editing became my voice.
+        </p>
+        <p style="color:var(--text-muted);line-height:1.9;margin-bottom:1.2rem;">
+          In 2013, I lost my father — a moment that changed everything. Rather than letting grief define me,
+          I chose to let it fuel my ambition. I committed myself to mastering every craft I touched:
+          video editing, visual effects, motion graphics, and social media strategy.
+        </p>
+        <p style="color:var(--text-muted);line-height:1.9;margin-bottom:2rem;">
+          Today, I help creators and brands transform their vision into cinematic realities.
+          Every frame I edit, every effect I craft, and every strategy I build carries the promise
+          I made to myself — to build a better future through creativity, one project at a time.
+        </p>
+
+        <!-- Tags -->
+        <div style="margin-bottom:2rem;">
+          <span class="about-tag">🎬 Video Editing</span>
+          <span class="about-tag">✨ VFX</span>
+          <span class="about-tag">📈 Growth Hacking</span>
+          <span class="about-tag">🎨 Motion Graphics</span>
+          <span class="about-tag">🧠 Self-Taught</span>
+          <span class="about-tag">💪 Resilient</span>
+        </div>
+
+        <!-- Info -->
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <div class="info-item">
+              <div class="icon"><i class="bi bi-calendar3"></i></div>
+              <div><div class="label">Date of Birth</div><div class="value">September 21, 2006</div></div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-item">
+              <div class="icon"><i class="bi bi-geo-alt-fill"></i></div>
+              <div><div class="label">Location</div><div class="value">Burundi, Africa</div></div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-item">
+              <div class="icon"><i class="bi bi-briefcase-fill"></i></div>
+              <div><div class="label">Profession</div><div class="value">Content Creator & Editor</div></div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-item">
+              <div class="icon"><i class="bi bi-envelope-fill"></i></div>
+              <div><div class="label">Email</div><div class="value"><a href="mailto:siwelbryle@gmail.com" style="color:var(--primary);">siwelbryle@gmail.com</a></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#contact" class="btn-primary-custom">
+            <i class="bi bi-envelope-fill"></i> Get In Touch
+          </a>
+          <a href="#" class="btn-outline-custom" download>
+            <i class="bi bi-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ SKILLS ══════════════ -->
+<section id="skills" class="section-padding" style="background:var(--bg);">
+  <div class="container">
+    <div class="text-center reveal">
+      <p style="color:var(--primary);font-weight:600;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;">Expertise</p>
+      <h2 class="section-title">My <span class="text-gradient">Skills</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Continuously sharpening every tool in my creative arsenal to deliver world-class results.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Technical Skills -->
+      <div class="col-lg-6 reveal-left">
+        <div class="glass-card p-4 h-100">
+          <h4 style="font-family:var(--font-head);font-size:1.1rem;margin-bottom:1.8rem;color:var(--secondary);">
+            <i class="bi bi-cpu-fill me-2"></i>Technical Skills
+          </h4>
+
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-camera-video-fill me-2" style="color:#9999FF;"></i>Adobe Premiere Pro</span><span>95%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-stars me-2" style="color:#9B72AA;"></i>After Effects</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-image-fill me-2" style="color:#31A8FF;"></i>Adobe Photoshop</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-magic me-2" style="color:var(--secondary);"></i>Visual Effects (VFX)</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-braces me-2" style="color:var(--primary);"></i>Flask Development</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Growth Skills -->
+      <div class="col-lg-6 reveal-right">
+        <div class="glass-card p-4 h-100">
+          <h4 style="font-family:var(--font-head);font-size:1.1rem;margin-bottom:1.8rem;color:var(--primary);">
+            <i class="bi bi-graph-up-arrow me-2"></i>Growth & Marketing
+          </h4>
+
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-youtube me-2" style="color:#FF0000;"></i>YouTube Growth</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-tiktok me-2" style="color:#69C9D0;"></i>TikTok Growth</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-instagram me-2" style="color:#E4405F;"></i>Instagram Growth</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-palette-fill me-2" style="color:#FFA500;"></i>Thumbnail Design</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span><i class="bi bi-lightning-fill me-2" style="color:#FFDD00;"></i>Content Strategy</span><span>82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Software icons -->
+      <div class="col-12 reveal">
+        <div class="glass-card p-4">
+          <h5 style="text-align:center;margin-bottom:2rem;color:var(--text-muted);font-size:.85rem;letter-spacing:2px;text-transform:uppercase;">Tools & Software</h5>
+          <div class="stagger-children" style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;">
+            {% set tools = [
+              ('bi-camera-video-fill','Premiere Pro','#9999FF'),
+              ('bi-stars','After Effects','#9B72AA'),
+              ('bi-image-fill','Photoshop','#31A8FF'),
+              ('bi-magic','VFX','#08D9D6'),
+              ('bi-youtube','YouTube','#FF0000'),
+              ('bi-tiktok','TikTok','#69C9D0'),
+              ('bi-instagram','Instagram','#E4405F'),
+              ('bi-code-slash','Flask','#FF2E63'),
+            ] %}
+            {% for icon, name, color in tools %}
+            <div style="text-align:center;">
+              <div class="skill-icon" style="border-color:{{ color }}33;margin:0 auto 0.5rem;">
+                <i class="bi {{ icon }}" style="color:{{ color }};"></i>
+              </div>
+              <span style="font-size:.78rem;color:var(--text-muted);">{{ name }}</span>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ SERVICES ══════════════ -->
+<section id="services" class="services-section section-padding">
+  <div class="container">
+    <div class="text-center reveal">
+      <p style="color:var(--secondary);font-weight:600;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;">What I Offer</p>
+      <h2 class="section-title">My <span class="text-gradient">Services</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">From raw footage to viral content — I handle every step of the creative process.</p>
+    </div>
+
+    <div class="row g-4 stagger-children">
+      {% set services = [
+        ('bi-camera-video-fill','Video Editing','Professional, cinematic video editing with perfect pacing, color grading, and sound design that brings your story to life.','Premiere Pro'),
+        ('bi-magic','VFX & Motion Graphics','Breathtaking visual effects, particle systems, 3D compositing, and animated titles that elevate your production quality.','After Effects'),
+        ('bi-graph-up-arrow','Social Media Growth','Data-driven growth strategies tailored for YouTube, TikTok, and Instagram using proven SEO and content frameworks.','Multi-Platform'),
+        ('bi-youtube','YouTube Optimization','Complete channel audits, SEO optimization, thumbnail strategy, and content calendars to maximize views and subscribers.','YouTube'),
+        ('bi-image-fill','Thumbnail Design','Eye-catching, click-worthy thumbnails that significantly improve your CTR and make your videos stand out in the feed.','Photoshop'),
+        ('bi-lightbulb-fill','Content Strategy','Full content planning, competitor analysis, niche positioning, and posting schedules to keep your audience engaged.','Strategy'),
+      ] %}
+      {% for icon, title, desc, tag in services %}
+      <div class="col-lg-4 col-md-6">
+        <div class="glass-card service-card">
+          <div class="service-icon"><i class="bi {{ icon }}"></i></div>
+          <h4>{{ title }}</h4>
+          <p>{{ desc }}</p>
+          <span class="service-tag">{{ tag }}</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ PORTFOLIO ══════════════ -->
+<section id="portfolio" class="portfolio-section section-padding">
+  <div class="container">
+    <div class="text-center reveal">
+      <p style="color:var(--primary);font-weight:600;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;">My Work</p>
+      <h2 class="section-title">Portfolio <span class="text-gradient">Showcase</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">A curated selection of projects that demonstrate the quality and versatility of my work.</p>
+    </div>
+
+    <!-- Filter tabs -->
+    <div class="filter-tabs reveal">
+      <button class="filter-btn active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="video">Video</button>
+      <button class="filter-btn" data-filter="vfx">VFX</button>
+      <button class="filter-btn" data-filter="motion">Motion</button>
+      <button class="filter-btn" data-filter="social">Social Media</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="portfolio-grid" id="portfolioGrid">
+      {% for project in projects %}
+      <div class="portfolio-item reveal" data-category="{{ project.category }}">
+        <img src="{{ project.image_url or 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600' }}"
+             alt="{{ project.title }}" loading="lazy">
+        {% if project.featured %}
+        <div class="featured-star" title="Featured"><i class="bi bi-star-fill"></i></div>
+        {% endif %}
+        <div class="portfolio-overlay">
+          <span class="portfolio-cat-badge">{{ project.category }}</span>
+          <h5>{{ project.title }}</h5>
+          <p>{{ project.description }}</p>
+          {% if project.tags %}
+          <div style="margin-top:.5rem;">
+            {% for tag in project.tags.split(',') %}
+            <span style="background:rgba(255,255,255,.1);color:#fff;padding:2px 8px;border-radius:50px;font-size:.72rem;margin-right:4px;">{{ tag.strip() }}</span>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ STATS ══════════════ -->
+<section class="stats-section section-padding">
+  <div class="container">
+    <div class="row g-4 stagger-children text-center">
+      {% set stats = [
+        ('🎬','200','Projects Completed','+'),
+        ('😊','50','Happy Clients','+'),
+        ('🎞️','500','Videos Edited','+'),
+        ('⏰','5000','Hours of Experience','+'),
+      ] %}
+      {% for emoji, num, label, suffix in stats %}
+      <div class="col-6 col-lg-3">
+        <div class="stat-card">
+          <span class="stat-icon">{{ emoji }}</span>
+          <div class="stat-number counter" data-target="{{ num }}" data-suffix="{{ suffix }}">0</div>
+          <div class="stat-label">{{ label }}</div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ TESTIMONIALS ══════════════ -->
+<section id="testimonials" class="testimonials-section section-padding">
+  <div class="container">
+    <div class="text-center reveal">
+      <p style="color:var(--secondary);font-weight:600;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;">Client Reviews</p>
+      <h2 class="section-title">What Clients <span class="text-gradient">Say</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Real words from real clients who trusted me with their creative vision.</p>
+    </div>
+
+    <div class="reveal" style="max-width:800px;margin:0 auto;position:relative;padding:0 70px;">
+      <div id="testimonialCarousel" class="carousel slide testimonial-carousel" data-bs-ride="carousel" data-bs-interval="5000">
+        <!-- Indicators -->
+        <div class="carousel-indicators" style="position:static;margin-top:1.5rem;">
+          {% for t in testimonials %}
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="{{ loop.index0 }}"
+                  {% if loop.first %}class="active"{% endif %}></button>
+          {% endfor %}
+        </div>
+
+        <div class="carousel-inner">
+          {% for t in testimonials %}
+          <div class="carousel-item {% if loop.first %}active{% endif %}">
+            <div class="glass-card testimonial-card">
+              <div class="star-rating">
+                {% for _ in range(t.rating) %}⭐{% endfor %}
+              </div>
+              <p class="testimonial-text">"{{ t.message }}"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">{{ t.name[0] }}</div>
+                <div>
+                  <div class="author-name">{{ t.name }}</div>
+                  <div class="author-role">{{ t.role }}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <i class="bi bi-chevron-left" style="color:var(--text);font-size:1rem;"></i>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <i class="bi bi-chevron-right" style="color:var(--text);font-size:1rem;"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section id="contact" class="contact-section section-padding">
+  <div class="container">
+    <div class="text-center reveal">
+      <p style="color:var(--primary);font-weight:600;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;">Get In Touch</p>
+      <h2 class="section-title">Let's <span class="text-gradient">Work Together</span></h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Have a project in mind? I'd love to hear about it and discuss how we can create something amazing.</p>
+    </div>
+
+    <div class="row g-5">
+      <!-- Info -->
+      <div class="col-lg-5 reveal-left">
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-envelope-fill" style="color:#fff;"></i></div>
+          <div class="contact-info-text">
+            <h6>Email</h6>
+            <a href="mailto:siwelbryle@gmail.com">siwelbryle@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-whatsapp" style="color:#fff;"></i></div>
+          <div class="contact-info-text">
+            <h6>WhatsApp</h6>
+            <a href="https://wa.me/1234567890" target="_blank">+257 XX XXX XXXX</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-geo-alt-fill" style="color:#fff;"></i></div>
+          <div class="contact-info-text">
+            <h6>Location</h6>
+            <p>Burundi, Africa</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-clock-fill" style="color:#fff;"></i></div>
+          <div class="contact-info-text">
+            <h6>Response Time</h6>
+            <p>Within 24 hours</p>
+          </div>
+        </div>
+
+        <!-- Social links -->
+        <div style="margin-top:2rem;">
+          <h6 style="margin-bottom:1rem;font-weight:700;">Follow Me</h6>
+          <div class="footer-social">
+            <a href="https://youtube.com" target="_blank" title="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://tiktok.com" target="_blank" title="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://instagram.com" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://wa.me/1234567890" target="_blank" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="col-lg-7 reveal-right">
+        <div class="glass-card p-4 p-lg-5">
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="form-group-custom">
+                  <label class="form-label-custom">Your Name *</label>
+                  <input type="text" name="name" class="form-control-custom"
+                         placeholder="John Doe" required maxlength="100">
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group-custom">
+                  <label class="form-label-custom">Email Address *</label>
+                  <input type="email" name="email" class="form-control-custom"
+                         placeholder="john@example.com" required maxlength="200">
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group-custom">
+                  <label class="form-label-custom">Subject *</label>
+                  <input type="text" name="subject" class="form-control-custom"
+                         placeholder="Video Editing Project" required maxlength="200">
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group-custom">
+                  <label class="form-label-custom">Message *</label>
+                  <textarea name="message" class="form-control-custom" rows="6"
+                            placeholder="Tell me about your project, goals, and timeline…" required maxlength="5000"></textarea>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn-primary-custom submit-btn w-100" style="justify-content:center;padding:16px;">
+                  <i class="bi bi-send-fill me-2"></i>Send Message
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="footer-brand">Siwel Bryle</div>
+        <p class="footer-desc">
+          Professional Video Editor, VFX Artist & Social Media Growth Specialist.
+          Transforming creative visions into cinematic realities.
+        </p>
+        <div class="footer-social mt-3">
+          <a href="https://www.youtube.com/@siwel_brylee"  target="_blank" title="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://tiktok.com"   target="_blank" title="TikTok"><i class="bi bi-tiktok"></i></a>
+          <a href="https://instagram.com"target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://wa.me/1234567890" target="_blank" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="mailto:siwelbryl@gmail.com" title="Email"><i class="bi bi-envelope-fill"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Navigation</p>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Services</p>
+        <ul class="footer-links">
+          <li><a href="#services">Video Editing</a></li>
+          <li><a href="#services">VFX & Motion</a></li>
+          <li><a href="#services">YouTube Growth</a></li>
+          <li><a href="#services">TikTok Growth</a></li>
+          <li><a href="#services">Thumbnails</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4">
+        <p class="footer-heading">Quick Contact</p>
+        <p style="color:var(--text-muted);font-size:.9rem;margin-bottom:.8rem;">Ready to start your project?</p>
+        <a href="#contact" class="btn-primary-custom" style="padding:12px 24px;font-size:.88rem;">
+          <i class="bi bi-rocket-takeoff-fill"></i> Start a Project
+        </a>
+        <div style="margin-top:1.5rem;">
+          <p style="color:var(--text-muted);font-size:.82rem;margin-bottom:.3rem;">
+            <i class="bi bi-envelope me-2" style="color:var(--primary);"></i>
+            siwelbryl@gmail.com
+          </p>
+          <p style="color:var(--text-muted);font-size:.82rem;">
+            <i class="bi bi-geo-alt me-2" style="color:var(--secondary);"></i>
+            Burundi, Africa
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 <a href="#">Siwel Bryle</a>. All Rights Reserved.</p>
+      <p>Crafted with ❤️ in Burundi</p>
+      <a href="/admin/login" style="color:var(--text-muted);font-size:.82rem;">
+        <i class="bi bi-shield-lock me-1"></i>Admin
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="backToTop" title="Back to top" aria-label="Back to top">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
